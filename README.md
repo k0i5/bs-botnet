@@ -23,7 +23,7 @@ O servidor sobe um painel no terminal. Cada cliente que conecta aparece na lista
     └── cliente/
         └── principal.go    cliente: registra, sinaliza, executa, devolve
 
-`interno/tipos.go` é o contrato. Mexe ali, os dois lados acompanham.
+`interno/tipos.go` é o contraato, Mexe ali, os dois lados acompanham
 
 ## build
 
@@ -39,7 +39,7 @@ Numa aba:
 
     ./bin/c2 -endereco :8080
 
-Noutra:
+Na outra:
 
     C2=http://127.0.0.1:8080 ./bin/bot
 
